@@ -22,4 +22,4 @@ The project involved the bioinformatic analysis of 16S rRNA gene sequencing data
 - R
 
 ## Data availability
-Due to the use of human biological samples, raw sequencing data, sample-level metadata and other potentially sensitive files are not included in this public repository. However, this repository provides a detailed overview of the bioinformatics workflow and analytical approaches used to process and analyze 16S rRNA sequencing data.
+Due to the use of human biological samples, raw sequencing data, sample-level metadata and other potentially sensitive files are not included in this public repository. This repository documents the main stages of the bioinformatics workflow and the analytical approaches used to process and analyze 16S rRNA gene sequencing data. It does not include the original analysis scripts or restricted research data.
