@@ -34,6 +34,7 @@ The analytical workflow included:
 - **R:** Statistical analysis and visualization.
 - **SILVA:** Taxonomic reference database.
 
+
 ## Repository structure
 
 ```text
@@ -43,8 +44,24 @@ The analytical workflow included:
 │   └── bioinformatics_workflow.md
 ├── references/
 │   └── software_and_resources.md
+├── scripts/
+│   ├── README.md
+│   ├── config.example.sh
+│   ├── 01_quality_control/
+│   ├── 02_preprocessing/
+│   ├── 03_qiime2/
+│   ├── 04_statistical_analysis/
+│   ├── 05_export/
+│   └── templates/
 └── README.md
 ```
+
+The `scripts/` directory contains organized Bash and R scripts
+for the main stages of the bioinformatics workflow.
+
+The scripts are provided as reusable templates. Input paths,
+metadata files and output directories must be adapted to each
+user's study environment.
 
 ## Data availability and responsible research
 
