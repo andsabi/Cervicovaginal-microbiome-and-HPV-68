@@ -1,13 +1,8 @@
-#!/usr/bin/env bash
-set -euo pipefail
-SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-source "${SCRIPT_DIR}/../config.sh"
+# Control de calidad de las lecturas FASTQ después de Cutadapt.
+# Los archivos evaluados corresponden al procesamiento de cada estudio.
 
-mkdir -p "${FASTQC_CUTADAPT_DIR}"
-shopt -s nullglob
-reads=("${CUTADAPT_DIR}"/*.fastq.gz)
-if ((${#reads[@]} == 0)); then
-  echo "No Cutadapt FASTQ outputs found in ${CUTADAPT_DIR}" >&2
-  exit 1
-fi
-fastqc "${reads[@]}" --threads "${THREADS}" --outdir "${FASTQC_CUTADAPT_DIR}"
+PROJECT_DIR="$HOME/YOUR_STUDY"
+
+mkdir -p "$PROJECT_DIR/data/fastqc_2"
+
+fastqc "$PROJECT_DIR"/data/cutadapt/*.fastq.gz -o "$PROJECT_DIR/data/fastqc_2"
