@@ -1,14 +1,8 @@
-#!/usr/bin/env bash
-set -euo pipefail
-SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-source "${SCRIPT_DIR}/../config.sh"
+# Control de calidad de las lecturas pareadas obtenidas con Trimmomatic.
+# Se evalúan únicamente los archivos que terminan en _paired.fastq.gz.
 
-mkdir -p "${FASTQC_TRIMMOMATIC_DIR}" "${MULTIQC_TRIMMOMATIC_DIR}"
-shopt -s nullglob
-reads=("${TRIMMOMATIC_DIR}"/*_paired.fastq.gz)
-if ((${#reads[@]} == 0)); then
-  echo "No paired Trimmomatic outputs found in ${TRIMMOMATIC_DIR}" >&2
-  exit 1
-fi
-fastqc "${reads[@]}" --threads "${THREADS}" --outdir "${FASTQC_TRIMMOMATIC_DIR}"
-multiqc "${FASTQC_TRIMMOMATIC_DIR}" --outdir "${MULTIQC_TRIMMOMATIC_DIR}"
+PROJECT_DIR="$HOME/YOUR_STUDY"
+
+mkdir -p "$PROJECT_DIR/data/fastqc_2_2"
+
+fastqc "$PROJECT_DIR"/data/trimmomatic/*_paired.fastq.gz -o "$PROJECT_DIR/data/fastqc_2_2"
