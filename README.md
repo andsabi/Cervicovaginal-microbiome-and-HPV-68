@@ -16,8 +16,6 @@ This project focuses on the bioinformatics characterization of the cervicovagina
 
 ## Bioinformatics workflow
 
-The analytical workflow included:
-
 1. Raw sequencing quality assessment using FastQC.
 2. Primer removal using Cutadapt.
 3. Additional quality trimming using Trimmomatic.
@@ -27,8 +25,6 @@ The analytical workflow included:
 7. Phylogenetic tree construction and alpha and beta diversity analysis.
 8. Cervicovaginal community state type (CST) characterization.
 9. Statistical analysis and data visualization using R.
-
-
 
 ## Tools and technologies
 
