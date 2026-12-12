@@ -12,27 +12,34 @@ This project focuses on the bioinformatics characterization of the cervicovagina
 - Describe the distribution of cervicovaginal community state types (CSTs).
 - Evaluate differences in bacterial community structure across CSTs.
 
+
 ## Bioinformatics workflow
 
-The analytical workflow included:
+The bioinformatics workflow included the following stages:
 
-1. Sequencing quality assessment using FastQC and MultiQC.
-2. Sequence preprocessing using Cutadapt and Trimmomatic.
-3. Amplicon sequence variant (ASV) inference using DADA2 within QIIME 2.
-4. Taxonomic classification using the SILVA reference database.
-5. Alpha and beta diversity analysis.
-6. Community state type characterization.
-7. Statistical analysis and data visualization in R.
+1. Raw sequencing quality assessment using FastQC.
+2. Primer removal using Cutadapt.
+3. Quality trimming using Trimmomatic as an additional preprocessing step.
+4. Paired-end sequence import into QIIME 2 using the Cutadapt-processed reads.
+5. ASV inference and chimera removal using DADA2.
+6. Taxonomic classification using the SILVA reference database.
+7. Phylogenetic tree construction and alpha and beta diversity analyses.
+8. Cervicovaginal community state type (CST) characterization.
+9. Statistical analysis and data visualization using R.
+
 
 ## Tools and technologies
 
-- **QIIME 2:** Microbiome bioinformatics analysis.
-- **DADA2:** ASV inference and sequence denoising.
-- **Cutadapt:** Primer and adapter trimming.
-- **Trimmomatic:** Quality trimming.
-- **FastQC / MultiQC:** Sequencing quality control.
-- **R:** Statistical analysis and visualization.
-- **SILVA:** Taxonomic reference database.
+The project used the following bioinformatics tools and resources:
+
+- QIIME 2: Amplicon sequence data processing and microbiome analysis.
+- DADA2: Paired-end sequence denoising, chimera removal and ASV inference.
+- Cutadapt: Removal of amplification primers.
+- Trimmomatic: Additional quality trimming of paired-end reads.
+- FastQC: Sequencing quality assessment.
+- MultiQC: Aggregation of quality control reports.
+- SILVA: Reference database for bacterial taxonomic classification.
+- R: Statistical analysis, microbial community assessment and data visualization.
 
 
 ## Repository structure
