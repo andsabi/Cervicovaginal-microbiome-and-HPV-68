@@ -1,0 +1,4 @@
+
+sample-id	forward-absolute-filepath	reverse-absolute-filepath
+sample_01	/path/to/sample_01_R1.fastq.gz	/path/to/sample_01_R2.fastq.gz
+sample_02	/path/to/sample_02_R1.fastq.gz	/path/to/sample_02_R2.fastq.gz
