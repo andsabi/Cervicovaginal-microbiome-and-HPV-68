@@ -1,0 +1,4 @@
+sample-id	VPH_68	CST	Coinfection	age
+sample_01	positive	CST_III	single	25
+sample_02	negative	CST_IV	none	30
+sample_03	positive	CST_IV	multiple	28
