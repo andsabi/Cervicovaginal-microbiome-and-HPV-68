@@ -32,7 +32,7 @@ scripts/
 | `03_qiime2/` | Sequence import, ASV inference, taxonomic classification, phylogenetic analysis, and diversity analyses using QIIME 2. |
 | `04_statistical_analysis/` | Statistical analysis and visualization in R, including diversity, taxonomic composition, and CST analyses. |
 | `05_export/` | Export of QIIME 2 artifacts and results for downstream analysis. |
-| `templates/` | Reusable templates for configuration and sample metadata. |
+| `templates/` | Example templates for paired-end sequence manifests and sample metadata.|
 
 ## Requirements
 
@@ -60,6 +60,19 @@ Before running the scripts:
 5. Check the input and output paths specified in each script.
 
 The example configuration file is a template. It must be adapted to the local environment before use.
+
+
+## Templates
+
+The `templates/` directory contains example files that can be adapted to individual studies:
+
+- `manifest_paired_end_template.tsv`: Example QIIME 2 paired-end sequence manifest containing sample identifiers and absolute FASTQ file paths.
+- `metadata_template.tsv`: Example sample metadata table for downstream microbiome and statistical analyses.
+
+Replace all example values with the corresponding information from your own study before running the workflow.
+
+Ensure that sample identifiers are consistent between the manifest, metadata file, and sequencing data.
+
 
 ## Execution order
 
