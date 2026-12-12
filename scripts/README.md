@@ -7,6 +7,7 @@ The scripts are organized into sequential analysis stages.
 
 ## Directory structure
 
+
 ```text
 scripts/
 ├── config.example.sh
@@ -17,7 +18,10 @@ scripts/
 ├── 04_statistical_analysis/
 ├── 05_export/
 └── templates/
+    ├── manifest_paired_end_template.tsv
+    └── metadata_template.tsv
 ```
+
 
 ## Workflow stages
 
