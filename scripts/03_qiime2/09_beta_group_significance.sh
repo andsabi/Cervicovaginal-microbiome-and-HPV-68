@@ -27,3 +27,11 @@ qiime diversity beta-group-significance \
     --p-method permanova \
     --p-pairwise \
     --o-visualization "$PROJECT_DIR/data/core/beta/CST_permanova.qzv"
+
+qiime diversity beta-group-significance \
+    --i-distance-matrix "$PROJECT_DIR/data/core/core-metrics/unweighted_unifrac_distance_matrix.qza" \
+    --m-metadata-file "$PROJECT_DIR/data/taxonomy/metadata.tsv" \
+    --m-metadata-column VPH_68 \
+    --p-method permanova \
+    --p-pairwise \
+    --o-visualization "$PROJECT_DIR/data/core/beta/unweighted_unifrac_permanova.qzv"
