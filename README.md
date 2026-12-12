@@ -13,19 +13,21 @@ This project focuses on the bioinformatics characterization of the cervicovagina
 - Evaluate differences in bacterial community structure across CSTs.
 
 
+
 ## Bioinformatics workflow
 
-The bioinformatics workflow included the following stages:
+The analytical workflow included:
 
 1. Raw sequencing quality assessment using FastQC.
 2. Primer removal using Cutadapt.
-3. Quality trimming using Trimmomatic as an additional preprocessing step.
-4. Paired-end sequence import into QIIME 2 using the Cutadapt-processed reads.
+3. Additional quality trimming using Trimmomatic.
+4. Paired-end sequence import into QIIME 2 using Cutadapt-processed reads.
 5. ASV inference and chimera removal using DADA2.
 6. Taxonomic classification using the SILVA reference database.
-7. Phylogenetic tree construction and alpha and beta diversity analyses.
+7. Phylogenetic tree construction and alpha and beta diversity analysis.
 8. Cervicovaginal community state type (CST) characterization.
 9. Statistical analysis and data visualization using R.
+
 
 
 ## Tools and technologies
@@ -43,6 +45,7 @@ The project used the following bioinformatics tools and resources:
 
 
 ## Repository structure
+
 
 ```text
 .
@@ -62,6 +65,7 @@ The project used the following bioinformatics tools and resources:
 │   └── templates/
 └── README.md
 ```
+
 
 The `scripts/` directory contains organized Bash and R scripts
 for the main stages of the bioinformatics workflow.
