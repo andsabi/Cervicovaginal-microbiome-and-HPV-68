@@ -21,5 +21,7 @@ The project involved the bioinformatic analysis of 16S rRNA gene sequencing data
 - MultiQC
 - R
 
+Software versions and additional resources are documented in references/software_and_resources.md.
+
 ## Data availability
 Due to the use of human biological samples, raw sequencing data, sample-level metadata and other potentially sensitive files are not included in this public repository. This repository documents the main stages of the bioinformatics workflow and the analytical approaches used to process and analyze 16S rRNA gene sequencing data. It does not include the original analysis scripts or restricted research data.
